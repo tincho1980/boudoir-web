@@ -1,33 +1,31 @@
-@import "tailwindcss";
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
 
+/* ==========================
+   🎨 VANGUARDIA DESIGN SYSTEM
+   ========================== */
 :root {
-  /* Vanguardia Color Palette */
-  --deep-black: #0D0D0D;
-  --warm-cream: #F7F1E7;
-  --muted-gold: #B89A67;
-  --sepia-shadow: #2C2A28;
-  --warm-beige: #E6CBB2;
-  
-  /* Base colors */
+  /* 🎨 Color Palette */
+  --deep-black: #0d0d0d;
+  --warm-cream: #f7f1e7;
+  --muted-gold: #b89a67;
+  --sepia-shadow: #2c2a28;
+  --warm-beige: #e6cbb2;
+  --soft-copper: #c5a572;
+  --elegant-gray: #8b8b8b;
+
+  /* Base Theme */
   --background: var(--deep-black);
   --foreground: var(--warm-cream);
   --accent: var(--muted-gold);
   --secondary: var(--warm-beige);
   --shadow: var(--sepia-shadow);
-}
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-accent: var(--accent);
-  --color-secondary: var(--secondary);
-  --color-shadow: var(--shadow);
-  
-  /* Custom fonts */
+  /* Typography */
   --font-javanese: var(--font-playfair);
   --font-humanist: var(--font-inter);
-  
-  /* Typography scale */
+
+  /* Font scale */
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-base: 1rem;
@@ -43,6 +41,7 @@
   --text-9xl: 8rem;
 }
 
+/* ========== RESET ========== */
 * {
   margin: 0;
   padding: 0;
@@ -61,99 +60,70 @@ body {
   overflow-x: hidden;
 }
 
-/* Custom scrollbar */
+/* ========== SCROLLBAR ========== */
 ::-webkit-scrollbar {
   width: 8px;
 }
-
 ::-webkit-scrollbar-track {
   background: var(--shadow);
 }
-
 ::-webkit-scrollbar-thumb {
   background: var(--accent);
   border-radius: 4px;
 }
-
 ::-webkit-scrollbar-thumb:hover {
   background: var(--warm-cream);
 }
 
-/* Typography utilities */
+/* ========== TYPOGRAPHY ========== */
 .font-javanese {
   font-family: var(--font-javanese);
 }
-
 .font-humanist {
   font-family: var(--font-humanist);
 }
 
-/* Animation utilities */
+/* ========== ANIMATIONS ========== */
 .animate-fade-up {
   animation: fadeUp 0.8s ease-out forwards;
 }
-
 .animate-fade-in {
   animation: fadeIn 1s ease-out forwards;
 }
-
 .animate-slide-up {
   animation: slideUp 0.6s ease-out forwards;
 }
 
 @keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
 }
-
 @keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
-
 @keyframes slideUp {
-  from {
-    opacity: 0;
-    transform: translateY(50px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-/* Cinematic effects */
+/* ========== CINEMATIC EFFECTS ========== */
 .cinematic-grain {
   position: relative;
 }
-
 .cinematic-grain::before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  inset: 0;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.1'/%3E%3C/svg%3E");
   pointer-events: none;
   z-index: 1;
 }
 
-/* Custom cursor for interactive elements */
+/* ========== CUSTOM CURSOR ========== */
 .cursor-glow {
   cursor: none;
 }
-
 .cursor-glow::after {
   content: '';
   position: fixed;
@@ -161,7 +131,7 @@ body {
   left: 0;
   width: 20px;
   height: 20px;
-  background: radial-gradient(circle, rgba(184, 154, 103, 0.3) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(184,154,103,0.3) 0%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
   z-index: 9999;
