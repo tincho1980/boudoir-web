@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vanguardia by Negrovski
 
-## Getting Started
+A sophisticated boudoir photography website built with Next.js, featuring cinematic design and smooth animations.
 
-First, run the development server:
+## 🎨 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Cinematic Design**: Moody, artistic, and intimate aesthetic with luxury minimalism
+- **Smooth Animations**: Framer Motion powered transitions and micro-interactions
+- **Responsive Layout**: Optimized for all device sizes
+- **SEO Optimized**: Built with Next.js App Router and comprehensive metadata
+- **Performance Focused**: Image optimization and lazy loading
+- **Accessibility**: WCAG compliant design and interactions
+
+## 🚀 Tech Stack
+
+- **Framework**: Next.js 15 with App Router
+- **Styling**: Tailwind CSS v4
+- **Animations**: Framer Motion + GSAP
+- **Typography**: Playfair Display + Inter
+- **Language**: TypeScript
+- **Deployment**: Vercel (recommended)
+
+## 🎯 Project Structure
+
+```
+src/
+├── app/                    # Next.js App Router
+│   ├── globals.css        # Global styles and CSS variables
+│   ├── layout.tsx         # Root layout with metadata
+│   └── page.tsx           # Home page
+├── components/
+│   ├── sections/          # Page sections
+│   │   ├── HeroSection.tsx
+│   │   ├── ManifestoSection.tsx
+│   │   ├── PhilosophySection.tsx
+│   │   ├── ExperienceSection.tsx
+│   │   ├── PortfolioSection.tsx
+│   │   └── ContactSection.tsx
+│   └── ui/                # Reusable UI components
+│       └── Navigation.tsx
+├── constants/
+│   └── content.ts         # Site content and configuration
+└── lib/
+    └── utils.ts           # Utility functions
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Design System
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Color Palette
+- **Deep Black**: `#0D0D0D` - Base background
+- **Warm Cream**: `#F7F1E7` - Text & highlights
+- **Muted Gold**: `#B89A67` - Accents and separators
+- **Sepia Shadow**: `#2C2A28` - Shadow tone
+- **Warm Beige**: `#E6CBB2` - Secondary backgrounds
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Typography
+- **Headings**: Playfair Display (Javanese Text alternative)
+- **Body**: Inter (Humanist alternative)
+- **Fallbacks**: System fonts
 
-## Learn More
+## 🚀 Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. **Run development server**:
+   ```bash
+   npm run dev
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Open in browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-## Deploy on Vercel
+## 📱 Sections
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Hero**: Cinematic landing with tagline and CTA
+2. **Manifesto**: Poetic text with fade-up animations
+3. **Philosophy**: Three-column philosophy statements
+4. **Experience**: Rolodex-style process cards
+5. **Portfolio**: Cinematic image gallery
+6. **Contact**: Elegant contact form and information
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎬 Animation Features
+
+- **Scroll-triggered animations** using Framer Motion
+- **Rolodex card effect** in Experience section
+- **Hover interactions** with smooth transitions
+- **Parallax effects** and depth layering
+- **Custom cursor effects** for interactive elements
+
+## 🔧 Customization
+
+### Content
+Edit `src/constants/content.ts` to update:
+- Site configuration
+- Manifesto text
+- Philosophy statements
+- Experience steps
+- Portfolio images
+- Contact information
+
+### Styling
+Modify `src/app/globals.css` to update:
+- Color palette
+- Typography scale
+- Animation keyframes
+- Custom utilities
+
+## 📦 Build & Deploy
+
+1. **Build for production**:
+   ```bash
+   npm run build
+   ```
+
+2. **Start production server**:
+   ```bash
+   npm start
+   ```
+
+3. **Deploy to Vercel**:
+   ```bash
+   npx vercel
+   ```
+
+## 🎯 Performance
+
+- **Image Optimization**: Next.js Image component
+- **Font Optimization**: Google Fonts with display swap
+- **Code Splitting**: Automatic with Next.js
+- **Lazy Loading**: Images and components
+- **SEO**: Comprehensive metadata and structured data
+
+## 📄 License
+
+This project is created for Vanguardia by Negrovski. All rights reserved.
+
+---
+
+**Built with ❤️ using Next.js, Tailwind CSS, and Framer Motion**
